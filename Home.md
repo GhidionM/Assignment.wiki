@@ -105,5 +105,6 @@ some installation directions
 some installation directions
 
 some installation directions
+[credits](credits)
 
 
